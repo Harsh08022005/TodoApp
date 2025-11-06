@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="Todo.css">
+  <script src="Todo1.js" defer></script>
+  <script src="Todo.js" defer></script>
+  <script src="Todo2.js" defer></script>
+</head>
+<body>
+   <section class="head">
+    <div class="hid2">
+      <div id="menu">Menu</div>
+      <h2>LOGO</h2>
+    </div>
+     <div class="hid2">
+      <a href="#login" class="aid">Login</a>
+      <a href="#contact" class="aid">Contact_Us</a> 
+     </div>
+   </section>
+   <section class="side">
+     <div class="s1">
+      <button id="clear">Clear</button>
+      <a href="#home" class="sid" id="home">Home</a>
+      <a href="#new" class="sid" id="newusertodo">New_Todo</a>
+      <a href="#account" class="sid">Account</a>
+      <a href="#contact" class="sid">Contact_Us</a>
+     </div>
+     <div class="s2">
+      <a href="#logout" class="sid">LogOut</a>
+     </div>
+   </section>
+   <section class="grid">
+       <div class="div1">
+        <div class="div1ele1">
+          <div class="imgdiv1">
+            <img src="box6_image.jpg" alt="profile" id="imgofdiv1">
+          </div>
+          <div class="contentdiv1">
+            <p class="demo1"><b>Welcome!</b><b> HarshLomate0802</b></p>
+            <p class="demo1"><b>What's new today...</b></p>
+          </div>
+        </div>
+      </div>
+       <div class="div2"><div class="div2ele1">
+    
+          <div class="today">Tasks</div>
+          <input type="text" id="inputtitle" placeholder="Search for anything..." oninput="search(value)">
+          <div class="filter" onclick="showdrop()">
+             filter
+          </div>
+          <div class="filtercont">
+            <div class="filter1" name="filter">filter by date</div>
+            <div class="filter1" name="sort">Sort by date</div>
+          </div>
+          <div class="inputfilter">
+            
+          </div>
+        <div class="tasks">
+
+        </div>
+       </div></div>
+       <div class="div3"><div class="div3ele1">
+          <div class="inputdata">
+            <label for="indexno" id="labelindexno">Enter Index:</label>
+            <input type="text" id="indexno" required>
+          </div>
+          <div class="checkbox">
+             <div class="entry">
+              <div class="colordiv"></div>
+              <label for="check1" class="label12">Completed</label>
+              <input type="checkbox" value="check1" id="check1">
+             </div>
+             <div class="entry">
+              <div class="colordiv1"></div>
+              <label for="check2" class="label12">Pending</label>
+              <input type="checkbox"  value="check2" id="check2">
+             </div>
+             <div class="entry">
+              <div class="colordiv2"></div>
+              <label for="check3" class="label12">Remove</label>
+              <input type="checkbox"  value="check3" id="check3">
+             </div>
+          </div>        
+          <button id="Update" onclick="update()">Update</button>
+       </div></div>
+   </section>
+   <scetion class="newtodo none">
+      <div class="notifi">
+        <div class="divcircle"></div>
+        <p class="noticont">Record Submitted Successfully...</p>
+      </div>
+      <div class="newtd1">
+        <form action="" class="form">
+          <div class="entry">
+            <label for="user" class="label">Enter UserID:</label>
+            <input type="text" id="user" onchange="userchange(value)" required>
+          </div>
+          <div class="entry">
+            <label for="work1" class="label">Enter Todo:</label>
+            <textarea cols="10" rows="10" id="work1" onchange="workchange(value)" required></textarea>
+          </div>
+          <div class="entry">
+            <label for="date" class="label">Enter Date:</label>
+            <input type="date" id="date" onchange="datechange(value)" required>
+          </div>
+          <button id="submit">Submit</button>
+        </form>
+      </div>
+   </scetion>
+</body>
+</html>
